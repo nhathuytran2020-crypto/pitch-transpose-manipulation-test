@@ -1,0 +1,5 @@
+{
+  "name": "Test feature",
+  "description": "Media Plus is a high-performance, offline-first music player and dashboard. It features advanced audio processing (pitch/speed shifting, EQ), intelligent GIF artwork management, dynamic theming based on album art, and robust local library management via IndexedDB and ZIP-to-album conversion.",
+  "requestFramePermissions": []
+}
